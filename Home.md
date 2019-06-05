@@ -35,5 +35,5 @@
 ```
 
 3. Anpassung von App.java
-- @SpringBootApplication - Annotation hinzufügen
+- <code>@SpringBootApplication</code> - Annotation hinzufügen
 - SpringApplication.run(App.class, args) - Inhalt von main()-Methode ersetzen
