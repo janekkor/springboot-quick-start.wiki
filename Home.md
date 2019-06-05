@@ -18,13 +18,13 @@
 2. Konfiguration (maven pom.xml)
 - Parent:
 
-<pre>
+```xml
 <parent>
   <groupId>org.springframework.boot</groupId>
   <artifactId>spring-boot-starter-parent</artifactId>
   <version>1.3.1.RELEASE</version>
 </parent>
-</pre>
+```
 
 - Dependencies:
 ```xml
