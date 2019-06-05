@@ -44,3 +44,17 @@
 - <code>model</code>
 - <code>repository</code>
 - <code>service</code>
+
+5. Controller hinzufügen
+- <code>HomeController.java</code> mit <code>@RestController</code> Annotation
+- Methode mit Mapping-Annotation hinzufügen
+<pre>
+@RequestMapping("/")
+public String home() {
+  return "Hello Onsite!";
+}
+</pre>
+
+6. Anwendung starten
+- Kontextmenu von App.java: Run As -> Java Application
+- Im Browser <code>http://localhost:8080</code> aufrufen
