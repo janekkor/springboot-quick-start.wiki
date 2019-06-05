@@ -33,3 +33,7 @@
   <artifactId>spring-boot-starter-web</artifactId>
 </dependency>
 ```
+
+3. Anpassung von App.java
+- @SpringBootApplication - Annotation hinzufügen
+- SpringApplication.run(App.class, args) - Inhalt von main()-Methode ersetzen
