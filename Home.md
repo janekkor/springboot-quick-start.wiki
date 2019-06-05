@@ -25,3 +25,10 @@
   <version>1.3.1.RELEASE</version>
 </parent>
 ```
+- Dependencies:
+```xml
+<dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+```
