@@ -15,7 +15,7 @@
 - Version: 0.0.1-SNAPSHOT
 - Package: de.onsite.quickstart
 
-2. Konfiguration (Maven pom.xml)
+2. Konfiguration (maven pom.xml)
 - Parent:
 ```xml
 <parent>
