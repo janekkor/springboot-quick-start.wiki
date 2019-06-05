@@ -12,4 +12,8 @@ Schritte zur Anwendung
 - Archetype: maven-archetype-quickstart
 - GroupId: de.onsite
 - ArtifactId: quickstart
-- Version: 
+- Version: 0.0.1-SNAPSHOT
+- Package: de.onsite.quickstart
+
+2. Konfiguration
+- Maven Dependencies hinzufügen (pom.xml)
