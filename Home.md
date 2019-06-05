@@ -36,4 +36,4 @@
 
 3. Anpassung von App.java
 - <code>@SpringBootApplication</code> - Annotation hinzufügen
-- SpringApplication.run(App.class, args) - Inhalt von main()-Methode ersetzen
+- <code>SpringApplication.run(App.class, args);</code> - Inhalt von main()-Methode ersetzen
