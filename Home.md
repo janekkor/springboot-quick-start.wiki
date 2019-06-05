@@ -38,9 +38,9 @@
 - <code>@SpringBootApplication</code> - Annotation hinzufügen
 - <code>SpringApplication.run(App.class, args);</code> - Inhalt von main()-Methode ersetzen
 
-4. Packages hinzufügen
-  _Packages unter <code>src/main/java/de/onsite/quickstart</code> hinzufügen_
+4. Packages unter <code>src/main/java/de/onsite/quickstart</code> hinzufügen 
+(Kontextmenu von de.onsite.quickstart: New -> Package)
 - <code>controller</code>
 - <code>model</code>
-- <code></code>
-- <code></code>
+- <code>repository</code>
+- <code>service</code>
