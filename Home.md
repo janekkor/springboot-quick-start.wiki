@@ -18,8 +18,10 @@
 2. Konfiguration
 - Maven Dependencies hinzufügen (pom.xml):
 - Parent:
+'''xml
 <parent>
   <groupId>org.springframework.boot</groupId>
   <artifactId>spring-boot-starter-parent</artifactId>
   <version>1.3.1.RELEASE</version>
 </parent>
+'''
