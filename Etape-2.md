@@ -69,3 +69,30 @@ INSERT INTO STUDENT (ID, FIRST_NAME, LAST_NAME) VALUES (0, 'Andrea', 'Berger');
 INSERT INTO STUDENT (ID, FIRST_NAME, LAST_NAME) VALUES (1, 'Adam', 'Schmidt');
 INSERT INTO STUDENT (ID, FIRST_NAME, LAST_NAME) VALUES (2, 'Alex', 'Hinz');
 </pre>
+
+4. Student-Bean mit DB-Mapping
+* Eine neue Klasse Student anlegen
+* Mit dem Inhalt füllen:
+<pre>
+@Entity
+@Table(name="STUDENT")
+public class Student
+{
+	
+	@Id
+	@GeneratedValue(strategy=GenerationType.IDENTITY)
+	@Column(name="ID")
+	private Long id;
+	
+	@Column(name="FIRST_NAME")
+	private String name;
+	
+	@Column(name="LAST_NAME")
+	private String description;
+</pre> 
+
+* zusätzlich noch die Getter, Setter und eine toString()-Methode hinzufügen
+
+<pre>
+TODO: Getter/Setter/toString()
+</pre>
