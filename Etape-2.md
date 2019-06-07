@@ -4,9 +4,9 @@
 
 ### Erweiterung der Anwendung aus Etape 1
 1. application.properties anlegen
-- unter src/main Unterverzeichnis resources anlegen
-- in resources application.properties anlegen
-- Initialinhalt für application.properties
+* unter src/main Unterverzeichnis resources anlegen
+* in resources application.properties anlegen
+* Initialinhalt für application.properties
 
 <pre>
 ### SERVER ###
@@ -15,21 +15,21 @@ server.port=8070
 </pre>
 
 2. DB (H2) hinzufügen/konfigurieren
-- maven (pom.xml)
+* maven (pom.xml)
 <pre>
 <dependency>
   <groupId>com.h2database</groupId>
   <artifactId>h2</artifactId>
 </dependency>
 </pre>
-- Konfiguration (application.properties)
+* Konfiguration (application.properties)
 <pre>
 spring.datasource.url=jdbc:h2:file:~/start;AUTO_SERVER=TRUE
 spring.datasource.username=sa
 spring.datasource.password=
 spring.datasource.driver-class-name=org.h2.Driver
 </pre>
-- Web-Zugriffskonsole auf DB (application.properties)
+* Web-Zugriffskonsole auf DB (application.properties)
 <pre>
 spring.h2.console.enabled=true
 spring.h2.console.path=/db
@@ -37,17 +37,19 @@ spring.h2.console.settings.web-allow-others=true
 </pre>
 
 3. Flyway hinzufügen/konfigurieren
-- maven (pom.xml)
+* maven (pom.xml)
+<pre>
 <dependency>
   <groupId>org.flywaydb</groupId>
   <artifactId>flyway-core</artifactId>
 </dependency>
-- Konfiguration (application.properties)
+</pre>
+* Konfiguration (application.properties)
 <pre>
 flyway.baseline-on-migrate=true
 spring.jpa.hibernate.ddl-auto=validate
 </pre>
-- Verzeichnis für SQL-Skripte anlegen: In
+* Verzeichnis für SQL-Skripte anlegen: In
 <pre>
 src\main\resources
 </pre>
@@ -55,7 +57,7 @@ das Verzeichnis anlegen
 <pre>
 db\migration
 </pre>
-- SQL-Skript mit dem Namen V02__create_and_populate_my_table.sql und dem Inhalt
+* SQL-Skript mit dem Namen V02__create_and_populate_my_table.sql und dem Inhalt
 <pre>
 CREATE TABLE STUDENT(
 ID BIGINT AUTO_INCREMENT not null,
