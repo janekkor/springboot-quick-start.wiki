@@ -80,7 +80,7 @@ INSERT INTO STUDENT (ID, FIRST_NAME, LAST_NAME) VALUES (2, 'Alex', 'Hinz');
 * Eine neue Klasse Student anlegen
 * Mit dem Inhalt füllen:
 <pre>
-package de.onsite.quickstart;
+package de.onsite.quickstart.model;
 
 import javax.persistence.Column;
 import javax.persistence.Entity;
