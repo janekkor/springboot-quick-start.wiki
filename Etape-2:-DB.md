@@ -2,7 +2,7 @@
 
 ## Etape 2
 
-### Erweiterung der Anwendung aus Etape 1
+### Erweiterung der Anwendung aus Etape 1 um die Datenbank
 1. application.properties anlegen
 * Unterverzeichnis anlegen
 <pre>
