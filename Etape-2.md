@@ -18,6 +18,12 @@ server.port=8070
 * maven (pom.xml)
 ```xml
 <dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-starter-data-jpa</artifactId>
+</dependency>
+```
+```xml
+<dependency>
   <groupId>com.h2database</groupId>
   <artifactId>h2</artifactId>
 </dependency>
