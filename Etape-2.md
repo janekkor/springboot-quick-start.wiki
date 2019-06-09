@@ -16,12 +16,12 @@ server.port=8070
 
 2. DB (H2) hinzufügen/konfigurieren
 * maven (pom.xml)
-<pre>
+```xml
 <dependency>
   <groupId>com.h2database</groupId>
   <artifactId>h2</artifactId>
 </dependency>
-</pre>
+```
 * Konfiguration (application.properties)
 <pre>
 spring.datasource.url=jdbc:h2:file:~/start;AUTO_SERVER=TRUE
@@ -38,12 +38,12 @@ spring.h2.console.settings.web-allow-others=true
 
 3. Flyway hinzufügen/konfigurieren
 * maven (pom.xml)
-<pre>
+```xml
 <dependency>
   <groupId>org.flywaydb</groupId>
   <artifactId>flyway-core</artifactId>
 </dependency>
-</pre>
+```
 * Konfiguration (application.properties)
 <pre>
 flyway.baseline-on-migrate=true
@@ -74,6 +74,19 @@ INSERT INTO STUDENT (ID, FIRST_NAME, LAST_NAME) VALUES (2, 'Alex', 'Hinz');
 * Eine neue Klasse Student anlegen
 * Mit dem Inhalt füllen:
 <pre>
+package de.jan.boot.model;
+
+import javax.persistence.Column;
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+/**
+ * Student Bean class
+ *
+ */
 @Entity
 @Table(name="STUDENT")
 public class Student
@@ -85,10 +98,51 @@ public class Student
 	private Long id;
 	
 	@Column(name="FIRST_NAME")
-	private String name;
+	private String firstName;
 	
 	@Column(name="LAST_NAME")
-	private String description;
+	private String lastName;
+	
+	public Student() {
+		//empty for hibernate
+	}
+	
+	public Student(String firstName, String lastName) {
+		super();
+		this.firstName = firstName;
+		this.lastName = lastName;
+	}
+	
+	public Long getId() {
+		return id;
+	}
+
+	public void setId(Long id) {
+		this.id = id;
+	}
+
+	public String getFirstName() {
+		return firstName;
+	}
+
+	public void setFirstName(String firstName) {
+		this.firstName = firstName;
+	}
+
+	public String getLastName() {
+		return lastName;
+	}
+
+	public void setLastName(String lastName) {
+		this.lastName = lastName;
+	}
+
+	@Override
+	public String toString() {
+		return "Student [id=" + id + ", firstName=" + firstName + ", lastName=" + lastName + "]";
+	}
+}
+
 </pre> 
 
 * zusätzlich noch die Getter, Setter und eine toString()-Methode hinzufügen
