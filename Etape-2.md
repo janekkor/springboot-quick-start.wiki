@@ -145,7 +145,15 @@ public class Student
 
 </pre> 
 
-5. Klassen und Methoden zum Lesen aus DB
-* Service Klasse mit findAll()
-* Repository Klasse mit findAll()
-* DAO-Klasse ?
+5. Repository zum Lesen aus DB
+<pre>
+package de.jan.boot.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import de.jan.boot.model.Student;
+
+public interface StudentRepository extends JpaRepository<Student, Long> {
+	
+}
+</pre>
