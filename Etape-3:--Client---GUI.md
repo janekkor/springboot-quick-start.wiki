@@ -16,3 +16,7 @@
 </dependency>
 ```
 3. xhtml-Datei mit Studentenliste anzeigen
+4. StudentBean.java als Backing Bean anlegen
+5. StudentService.java / StudentServiceImpl.java anlegen
+6. application.properties (client)
+7. Anwendung neu starten
