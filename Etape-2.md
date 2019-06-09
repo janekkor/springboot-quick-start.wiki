@@ -171,4 +171,8 @@ public List<Student> students() {
   return studRep.findAll();
 }
 </pre>
-7. Fertig!
+
+7. Anwendung new starten
+* Anwendung anhalten, falls sie noch läuft. 
+* Anwendung starten in Kontextmenu von App.java: Run As -> Java Application
+* Im Browser <code>http://localhost:8070/students</code> aufrufen
