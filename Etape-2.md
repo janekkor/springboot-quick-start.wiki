@@ -153,11 +153,11 @@ public class Student
 
 5. Repository zum Lesen aus DB
 <pre>
-package de.jan.boot.repository;
+package de.onsite.quickstart.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import de.jan.boot.model.Student;
+import de.onsite.quickstart.model.Student;
 
 public interface StudentRepository extends JpaRepository<Student, Long> {
 	
