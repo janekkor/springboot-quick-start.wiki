@@ -166,9 +166,14 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
 
 6. Erweiterung von HomeController.java
 <pre>
+@Autowired
+StudentRepository studentRep;
+	
+...	
+
 @RequestMapping("/students")
 public List<Student> students() {
-  return studRep.findAll();
+  return studentRep.findAll();
 }
 </pre>
 
