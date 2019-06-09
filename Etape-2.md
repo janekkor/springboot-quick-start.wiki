@@ -74,7 +74,7 @@ INSERT INTO STUDENT (ID, FIRST_NAME, LAST_NAME) VALUES (2, 'Alex', 'Hinz');
 * Eine neue Klasse Student anlegen
 * Mit dem Inhalt füllen:
 <pre>
-package de.jan.boot.model;
+package de.onsite.quickstart;
 
 import javax.persistence.Column;
 import javax.persistence.Entity;
@@ -145,8 +145,7 @@ public class Student
 
 </pre> 
 
-* zusätzlich noch die Getter, Setter und eine toString()-Methode hinzufügen
-
-<pre>
-TODO: Getter/Setter/toString()
-</pre>
+5. Klassen und Methoden zum Lesen aus DB
+* Service Klasse mit findAll()
+* Repository Klasse mit findAll()
+* DAO-Klasse ?
