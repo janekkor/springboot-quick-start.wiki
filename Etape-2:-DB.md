@@ -4,15 +4,10 @@
 
 ### Erweiterung der Anwendung aus Etape 1
 1. application.properties anlegen
-* unter 
+* Unterverzeichnis anlegen
 <pre>
-src/main 
+src/main/resources
 </pre>
-Unterverzeichnis 
-<pre>
-resources 
-</pre>
-anlegen
 * in resources application.properties anlegen
 * Initialinhalt für application.properties
 
