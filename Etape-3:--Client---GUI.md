@@ -70,6 +70,45 @@ logging.file = D:\\logs\\quickstart.log
 * Klasse StudentRepository.java anlegen
 * Inhalt füllen
 <pre>
+package de.jan.boot.service;
+
+
+import java.util.List;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.core.ParameterizedTypeReference;
+import org.springframework.http.HttpMethod;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Component;
+import org.springframework.web.client.RestTemplate;
+
+/**
+ * My first boot REST client
+ *
+ */
+@Component
+public class StudentRepository 
+{
+        private static final Logger log = LoggerFactory.getLogger(StudentRepository.class);
+
+        @Value("${restServer.studentURLWithPort}")
+        private String restServerURLWithPort;
+        
+        
+		public List<Student> retrieveAllStudents() {
+        	RestTemplate restTemplate = new RestTemplate();
+        	ResponseEntity<List<Student>> studentResponse =
+        	        restTemplate.exchange(restServerURLWithPort + "/students",
+        	                    HttpMethod.GET, null, new ParameterizedTypeReference<List<Student>>() {
+        	            });
+        	List<Student> students = studentResponse.getBody();
+        	log.debug("Students retrieved from the database: ");
+        	log.debug("\n" + students);
+        	return students;
+        }        
+}
 
 </pre>
 7. StudentBean.java als Backing Bean anlegen
