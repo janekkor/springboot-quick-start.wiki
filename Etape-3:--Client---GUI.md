@@ -2,7 +2,7 @@
 
 ## Etape 3: Client - GUI
 
-### Erweiterung der Anwendung aus Etape 3 um die GUI
+### Erweiterung der Anwendung aus Etape 2 um die GUI
 1. Erstelle ein weiteres Maven-Projekt in Eclipse
 - New -> Maven Project 
 - Default Workspace location
@@ -30,7 +30,7 @@
   <artifactId>spring-boot-starter-web</artifactId>
 </dependency>
 ```
-... um Primefaces erweitern ...
+... und noch um Primefaces erweitern ...
 ```xml
 <dependency>
   <groupId>org.joinfaces</groupId>
@@ -45,18 +45,17 @@
 
 4. Packages unter <code>src/main/java/de/onsite/quickstart</code> hinzufügen 
 (Kontextmenu von de.onsite.quickstart: New -> Package)
-- <code>controller</code>
 - <code>model</code>
 - <code>repository</code>
 - <code>service</code>
 
 
-3. xhtml-Datei mit Studentenliste anzeigen
-4. StudentBean.java als Backing Bean anlegen
-5. StudentService.java / StudentServiceImpl.java anlegen
-6. application.properties (client)
+5. application.properties (client)
+6. StudentRepository.java / StudentRepositoryImpl.java anlegen
+7. StudentBean.java als Backing Bean anlegen
+8. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
 
-7. Anwendung neu starten
+9. Anwendung neu starten
 - Sicherstellen, dass ServerApp läuft (http://localhost:8070 aufrufen)
 - Kontextmenu von ClientApp.java: Run As -> Java Application
 - Im Browser <code>http://localhost:8071</code> aufrufen
