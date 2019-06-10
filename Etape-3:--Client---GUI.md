@@ -51,6 +51,17 @@
 
 
 5. application.properties (client)
+<pre>
+src/main/resources
+</pre>
+Verzeichnis anlegen
+* Inhalt füllen
+<pre>
+### CLIENT ###
+
+server.port=8092
+restServer.dishURLWithPort=http://localhost:8091
+</pre>
 6. StudentRepository.java / StudentRepositoryImpl.java anlegen
 7. StudentBean.java als Backing Bean anlegen
 8. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
