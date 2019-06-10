@@ -191,7 +191,7 @@ public class StudentBean {
 </pre>
 
 9. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
-<pre>
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml"
@@ -226,7 +226,7 @@ public class StudentBean {
 
 </h:body>
 </html>
-</pre>
+```
 
 10. Anwendung neu starten
 - Sicherstellen, dass ServerApp läuft (http://localhost:8070 aufrufen)
