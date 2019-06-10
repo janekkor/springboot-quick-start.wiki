@@ -180,7 +180,8 @@ public List<Student> students() {
 }
 </pre>
 
-7. Anwendung new starten
-* Anwendung anhalten, falls sie noch läuft. 
-* Anwendung starten in Kontextmenu von App.java: Run As -> Java Application
+7. App.java in ServerApp.java umbenennen (davor Anwendung anhalten, falls sie läuft)
+
+8. Anwendung starten
+* Anwendung in Kontextmenu von ServerApp.java: Run As -> Java Application starten
 * Im Browser <code>http://localhost:8070/students</code> aufrufen
