@@ -66,51 +66,10 @@ restServer.studentURLWithPort=http://localhost:8070
 logging.level=DEBUG
 logging.file = D:\\logs\\quickstart.log
 </pre>
-6. StudentRepository.java anlegen
-* Klasse StudentRepository.java anlegen
+
+6. Student.java anlegen
+* Klasse Student anlegen
 * Inhalt füllen
-<pre>
-package de.onsite.quickstart.repository;
-
-import java.util.List;
-
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.core.ParameterizedTypeReference;
-import org.springframework.http.HttpMethod;
-import org.springframework.http.ResponseEntity;
-import org.springframework.stereotype.Component;
-import org.springframework.web.client.RestTemplate;
-
-/**
- * My first boot REST client
- *
- */
-@Component
-public class StudentRepository 
-{
-        private static final Logger log = LoggerFactory.getLogger(StudentRepository.class);
-
-        @Value("${restServer.studentURLWithPort}")
-        private String restServerURLWithPort;
-        
-        
-		public List<Student> retrieveAllStudents() {
-        	RestTemplate restTemplate = new RestTemplate();
-        	ResponseEntity<List<Student>> studentResponse =
-        	        restTemplate.exchange(restServerURLWithPort + "/students",
-        	                    HttpMethod.GET, null, new ParameterizedTypeReference<List<Student>>() {
-        	            });
-        	List<Student> students = studentResponse.getBody();
-        	log.debug("Students retrieved from the database: ");
-        	log.debug("\n" + students);
-        	return students;
-        }        
-}
-
-</pre>
-7. Student.java anlegen
 <pre>
 package de.onsite.quickstart.model;
 
@@ -153,9 +112,88 @@ public class Student
 }
 
 </pre>
-8. StudentBean.java als Backing Bean anlegen
-9. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
 
+7. StudentRepository.java anlegen
+* Klasse StudentRepository.java in repository Package anlegen
+* Inhalt füllen
+<pre>
+package de.onsite.quickstart.repository;
+
+import java.util.List;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.core.ParameterizedTypeReference;
+import org.springframework.http.HttpMethod;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Component;
+import org.springframework.web.client.RestTemplate;
+
+import de.onsite.quickstart.model.Student;
+
+/**
+ * My first boot REST client
+ *
+ */
+@Component
+public class StudentRepository 
+{
+        private static final Logger log = LoggerFactory.getLogger(StudentRepository.class);
+
+        @Value("${restServer.studentURLWithPort}")
+        private String restServerURLWithPort;
+        
+        
+		public List<Student> retrieveAllStudents() {
+        	RestTemplate restTemplate = new RestTemplate();
+        	ResponseEntity<List<Student>> studentResponse =
+        	        restTemplate.exchange(restServerURLWithPort + "/students",
+        	                    HttpMethod.GET, null, new ParameterizedTypeReference<List<Student>>() {
+        	            });
+        	List<Student> students = studentResponse.getBody();
+        	log.debug("Students retrieved from the database: ");
+        	log.debug("\n" + students);
+        	return students;
+        }        
+}
+</pre>
+
+8. StudentBean.java als Backing Bean anlegen
+<pre>
+package de.onsite.quickstart;
+
+import java.util.List;
+
+import javax.annotation.PostConstruct;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+import org.springframework.web.context.annotation.SessionScope;
+
+import de.onsite.quickstart.model.StudentRepository;
+
+@Component
+@SessionScope
+public class StudentBean {
+
+	@SuppressWarnings("unused")
+	private List<Student> students;
+	
+	@Autowired
+	StudentRepository studentRep;
+	
+	@PostConstruct
+	public void init() {
+		students = studentRep.retrieveAllStudents();
+	}	
+}
+</pre>
+
+9. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
+<pre>
+
+</pre>
 10. Anwendung neu starten
 - Sicherstellen, dass ServerApp läuft (http://localhost:8070 aufrufen)
 - Kontextmenu von ClientApp.java: Run As -> Java Application
