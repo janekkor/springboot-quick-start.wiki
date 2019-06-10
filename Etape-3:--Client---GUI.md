@@ -70,8 +70,7 @@ logging.file = D:\\logs\\quickstart.log
 * Klasse StudentRepository.java anlegen
 * Inhalt füllen
 <pre>
-package de.jan.boot.service;
-
+package de.onsite.quickstart.repository;
 
 import java.util.List;
 
@@ -111,10 +110,12 @@ public class StudentRepository
 }
 
 </pre>
-7. StudentBean.java als Backing Bean anlegen
-8. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
+7. Student.java anlegen
 
-9. Anwendung neu starten
+8. StudentBean.java als Backing Bean anlegen
+9. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
+
+10. Anwendung neu starten
 - Sicherstellen, dass ServerApp läuft (http://localhost:8070 aufrufen)
 - Kontextmenu von ClientApp.java: Run As -> Java Application
 - Im Browser <code>http://localhost:8071</code> aufrufen
