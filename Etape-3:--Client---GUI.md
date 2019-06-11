@@ -70,7 +70,7 @@ logging.file = D:\\logs\\quickstart.log
 6. Student.java anlegen
 * Klasse Student anlegen
 * Inhalt füllen
-<pre>
+```xml
 package de.onsite.quickstart.model;
 
 /**
@@ -111,12 +111,12 @@ public class Student
 	}
 }
 
-</pre>
+```
 
 7. StudentRepository.java anlegen
 * Klasse StudentRepository.java in repository Package anlegen
 * Inhalt füllen
-<code>
+```xml
 package de.onsite.quickstart.repository;
 
 import java.util.List;
@@ -159,10 +159,10 @@ public class StudentRepository
         }
 		
 }
-</code>
+```
 
 8. StudentBean.java als Backing Bean anlegen
-<pre>
+```xml
 package de.onsite.quickstart;
 
 import java.util.List;
@@ -190,7 +190,7 @@ public class StudentBean {
 		students = studentRep.retrieveAllStudents();
 	}	
 }
-</pre>
+```
 
 9. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
 ```xml
