@@ -8,7 +8,7 @@
 - Default Workspace location
 - Archetype: maven-archetype-quickstart
 - GroupId: de.onsite
-- ArtifactId: quickstart_client
+- ArtifactId: quickstart-client
 - Version: 0.0.1-SNAPSHOT
 - Package: de.onsite.quickstart
 
