@@ -26,15 +26,15 @@
 
 - Dependencies:
 ```xml
-  <dependency>
-    <groupId>org.springframework.boot</groupId>
-    <artifactId>spring-boot-starter-web</artifactId>
-  </dependency>
-  <dependency>
-    <groupId>org.springframework</groupId>
-    <artifactId>spring-core</artifactId>
-    <version>5.0.8.RELEASE</version> <!-- This version is needed to get ParameterizedTypeReference -->
-  </dependency>	
+<dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+<dependency>
+  <groupId>org.springframework</groupId>
+  <artifactId>spring-core</artifactId>
+  <version>5.0.8.RELEASE</version> <!-- This version is needed to get ParameterizedTypeReference -->
+</dependency>	
 ```
 ... und noch um Primefaces erweitern ...
 ```xml
