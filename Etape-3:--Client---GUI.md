@@ -116,7 +116,7 @@ public class Student
 7. StudentRepository.java anlegen
 * Klasse StudentRepository.java in repository Package anlegen
 * Inhalt füllen
-<pre>
+<code>
 package de.onsite.quickstart.repository;
 
 import java.util.List;
@@ -131,6 +131,7 @@ import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestTemplate;
 
 import de.onsite.quickstart.model.Student;
+
 
 /**
  * My first boot REST client
@@ -155,9 +156,10 @@ public class StudentRepository
         	log.debug("Students retrieved from the database: ");
         	log.debug("\n" + students);
         	return students;
-        }        
+        }
+		
 }
-</pre>
+</code>
 
 8. StudentBean.java als Backing Bean anlegen
 <pre>
