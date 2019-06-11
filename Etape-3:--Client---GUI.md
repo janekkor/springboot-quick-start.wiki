@@ -198,7 +198,7 @@ public class StudentBean {
 }
 ```
 
-9. xhtml-Datei in resources-Verzeichnis mit Studentenliste anzeigen
+9. studentList.xhtml-Datei im src/main/resources/META-INF/resources-Verzeichnis anlegen
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
@@ -212,9 +212,9 @@ public class StudentBean {
 	<title>Alle Studenten</title>
 </h:head>
 		<h:form id="studentForm">
-			<h:outputText value="Alle Studenten aus der Datenbank"/>
+			<h:outputText value="Alle Studenten aus der Datenbank" style="font-size:20px"/>
 		
-			<p:panel header="Studentenübersicht.">
+			<p:panel>
 			
 				<p:dataTable var="student" value="#{studentBean.students}">
 	
@@ -239,4 +239,4 @@ public class StudentBean {
 10. Anwendung neu starten
 - Sicherstellen, dass ServerApp läuft (http://localhost:8070 aufrufen)
 - Kontextmenu von ClientApp.java: Run As -> Java Application
-- Im Browser <code>http://localhost:8071</code> aufrufen
+- Im Browser <code>http://localhost:8071/studentList.xhtml</code> aufrufen
