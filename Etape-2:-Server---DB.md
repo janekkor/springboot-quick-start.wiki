@@ -24,8 +24,6 @@ server.port=8070
   <groupId>org.springframework.boot</groupId>
   <artifactId>spring-boot-starter-data-jpa</artifactId>
 </dependency>
-```
-```xml
 <dependency>
   <groupId>com.h2database</groupId>
   <artifactId>h2</artifactId>
@@ -82,7 +80,7 @@ INSERT INTO STUDENT (ID, FIRST_NAME, LAST_NAME) VALUES (2, 'Alex', 'Hinz');
 4. Student-Bean mit DB-Mapping
 * Eine neue Klasse Student anlegen
 * Mit dem Inhalt füllen:
-<pre>
+```xml
 package de.onsite.quickstart.model;
 
 import javax.persistence.Column;
@@ -152,10 +150,10 @@ public class Student
 	}
 }
 
-</pre> 
+``` 
 
 5. Repository zum Lesen aus DB
-<pre>
+```xml
 package de.onsite.quickstart.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -165,10 +163,10 @@ import de.onsite.quickstart.model.Student;
 public interface StudentRepository extends JpaRepository<Student, Long> {
 	
 }
-</pre>
+```
 
 6. Erweiterung von HomeController.java
-<pre>
+```xml
 @Autowired
 StudentRepository studentRep;
 	
@@ -178,7 +176,7 @@ StudentRepository studentRep;
 public List<Student> students() {
   return studentRep.findAll();
 }
-</pre>
+```
 
 7. App.java in ServerApp.java umbenennen (davor Anwendung anhalten, falls sie läuft)
 
