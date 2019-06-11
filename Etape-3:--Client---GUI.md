@@ -179,23 +179,34 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 import org.springframework.web.context.annotation.SessionScope;
 
-import de.onsite.quickstart.model.StudentRepository;
+import de.onsite.quickstart.model.Student;
+import de.onsite.quickstart.repository.StudentRepository;
+
 
 @Component
 @SessionScope
 public class StudentBean {
 
+	@Autowired
+	private StudentRepository studentRep;
+
 	@SuppressWarnings("unused")
 	private List<Student> students;
-	
-	@Autowired
-	StudentRepository studentRep;
 	
 	@PostConstruct
 	public void init() {
 		students = studentRep.retrieveAllStudents();
+	}
+
+	public List<Student> getStudents() {
+		return students;
+	}
+
+	public void setStudents(List<Student> students) {
+		this.students = students;
 	}	
 }
+
 ```
 
 9. studentList.xhtml-Datei im src/main/resources/META-INF/resources-Verzeichnis anlegen
