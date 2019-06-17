@@ -67,10 +67,6 @@ src/main/resources
 
 server.port=8071
 restServer.studentURLWithPort=http://localhost:8070
-
-#The logging config
-logging.level=DEBUG
-logging.file = D:\\logs\\quickstart.log
 </pre>
 
 6. Student.java anlegen
@@ -131,8 +127,6 @@ package de.onsite.quickstart.repository;
 
 import java.util.List;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.http.HttpMethod;
@@ -150,7 +144,6 @@ import de.onsite.quickstart.model.Student;
 @Component
 public class StudentRepository 
 {
-        private static final Logger log = LoggerFactory.getLogger(StudentRepository.class);
 
         @Value("${restServer.studentURLWithPort}")
         private String restServerURLWithPort;
@@ -163,8 +156,6 @@ public class StudentRepository
         	                    HttpMethod.GET, null, new ParameterizedTypeReference<List<Student>>() {
         	            });
         	List<Student> students = studentResponse.getBody();
-        	log.debug("Students retrieved from the database: ");
-        	log.debug("\n" + students);
         	return students;
         }
 		
