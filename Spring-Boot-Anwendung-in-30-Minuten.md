@@ -5,9 +5,16 @@ Es dauerte Tage oder Wochen bis eine einfache Anwendung am Anfang lief. Mit Spri
 
 ### Was beinhaltet die Anwendung:
 * Primefaces GUI
-* Java Businesslogik
+* Java / Maven basierte Projektstruktur
 * REST Schnittstelle
 * Zwei Module: Client und Server
 * Datenbank
 * Flyway Framework
-* Kann um beliebige weitere Spring basierte Funktionalität erweitert werden
+
+### Was bietet Spring Boot:
+* Schnellen Start einer Spring-Anwendung
+* "Starter-Maven-Dependencies"
+* Vorkonfigurierte Frameworks
+* Embeded Applicaton server
+* Man braucht nur Java um eine Spring Boot Anwendung zu betreiben
+* Kann um beliebige weitere Spring basierte Funktionalität erweitert werden (Logging, Log-In, Metrics,...)
