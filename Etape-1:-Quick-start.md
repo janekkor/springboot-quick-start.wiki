@@ -36,7 +36,7 @@
 </dependency>
 ```
 
-- Build (direkt unter build, nicht in pluginManagement):
+- Build (direkt unter build, nicht in pluginManagement - benötigt für excecutable jar):
 ```xml
 <plugins>
   <plugin>
@@ -45,6 +45,7 @@
   </plugin>
 </plugins>
 ```
+Die excecutable jar wird mitgebaut und in target-Unterverzeichnis abgelegt (größer als 10 MB), wenn <code>mvn clean install</code> ausgeführt wird.
 
 3. Anpassung von App.java
 - <code>@SpringBootApplication</code> - Annotation hinzufügen
