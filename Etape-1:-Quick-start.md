@@ -36,6 +36,16 @@
 </dependency>
 ```
 
+- Build (direkt unter build, nicht in pluginManagement):
+```xml
+<plugins>
+  <plugin>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-maven-plugin</artifactId>
+  </plugin>
+</plugins>
+```
+
 3. Anpassung von App.java
 - <code>@SpringBootApplication</code> - Annotation hinzufügen
 - <code>SpringApplication.run(App.class, args);</code> - Inhalt von main()-Methode ersetzen
