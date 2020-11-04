@@ -62,7 +62,6 @@
 4. Packages unter <code>src/main/java/de/onsite/quickstart</code> hinzufügen 
 (Kontextmenu von de.onsite.quickstart: New -> Package)
 - <code>model</code>
-- <code>repository</code>
 - <code>service</code>
 
 
@@ -129,11 +128,11 @@ public class Student
 
 ```
 
-7. StudentRepository.java anlegen
-* Klasse StudentRepository.java in repository Package anlegen
+7. StudentService.java anlegen
+* Klasse StudentService.java in service Package anlegen
 * Inhalt füllen
 ```xml
-package de.onsite.quickstart.repository;
+package de.onsite.quickstart.service;
 
 import java.util.List;
 
@@ -152,7 +151,7 @@ import de.onsite.quickstart.model.Student;
  *
  */
 @Component
-public class StudentRepository 
+public class StudentService 
 {
 
         @Value("${restServer.studentURLWithPort}")
@@ -185,7 +184,7 @@ import org.springframework.stereotype.Component;
 import org.springframework.web.context.annotation.SessionScope;
 
 import de.onsite.quickstart.model.Student;
-import de.onsite.quickstart.repository.StudentRepository;
+import de.onsite.quickstart.repository.StudentService;
 
 
 @Component
@@ -193,14 +192,14 @@ import de.onsite.quickstart.repository.StudentRepository;
 public class StudentBean {
 
 	@Autowired
-	private StudentRepository studentRep;
+	private StudentService studentService;
 
 	@SuppressWarnings("unused")
 	private List<Student> students;
 	
 	@PostConstruct
 	public void init() {
-		students = studentRep.retrieveAllStudents();
+		students = studentService.retrieveAllStudents();
 	}
 
 	public List<Student> getStudents() {
