@@ -44,6 +44,16 @@
 </dependency>
 ```
 
+- Build (needed for creating an all including executable jar in target subdirectory with <code>mvn clean install</code>):
+```xml
+<plugins>
+  <plugin>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-maven-plugin</artifactId>
+  </plugin>
+</plugins>
+```
+
 3. Anpassung von App.java
 * App.java in ClientApp.java umbenennen 
 * <code>@SpringBootApplication</code> - Annotation hinzufügen
