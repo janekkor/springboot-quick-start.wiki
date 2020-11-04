@@ -184,7 +184,7 @@ import org.springframework.stereotype.Component;
 import org.springframework.web.context.annotation.SessionScope;
 
 import de.onsite.quickstart.model.Student;
-import de.onsite.quickstart.repository.StudentService;
+import de.onsite.quickstart.service.StudentService;
 
 
 @Component
