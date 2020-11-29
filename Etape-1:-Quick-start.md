@@ -63,7 +63,7 @@ Die excecutable jar wird mitgebaut und in target-Unterverzeichnis abgelegt (grö
 - <code>HomeController.java</code> mit <code>@RestController</code> Annotation
 - Methode mit Mapping-Annotation hinzufügen
 <pre>
-@RequestMapping("/")
+@GetMapping("/")
 public String home() {
   return "Hello Onsite!";
 }
