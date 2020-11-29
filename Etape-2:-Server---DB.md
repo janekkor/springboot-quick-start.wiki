@@ -172,7 +172,7 @@ StudentRepository studentRep;
 	
 ...	
 
-@RequestMapping("/students")
+@GetMapping("/students")
 public List<Student> students() {
   return studentRep.findAll();
 }
